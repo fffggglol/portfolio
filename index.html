@@ -49,15 +49,15 @@ img{display:block}
 
 /* Hero */
 .hero{position:relative;height:100vh;height:100svh;overflow:hidden}
-.hero-img{position:absolute;inset:0;clip-path:inset(28% 38% 22% 38% round 22px);will-change:clip-path;background:var(--blush)}
-.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img{position:absolute;inset:0;clip-path:inset(9% 38% 51% 38% round 22px);will-change:clip-path;background:var(--blush)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .hero-name{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:clamp(140px,26vw,420px);pointer-events:none;margin:0}
 .hero-name span{font-family:var(--display);font-weight:340;font-size:clamp(56px,13vw,210px);line-height:.9;letter-spacing:-.035em;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144}
 .hero-name span:last-child{font-style:italic;color:var(--rose)}
 .hero-sub{position:absolute;left:var(--side-l);right:var(--side-r);bottom:28px;display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 @media (max-width:640px){
   .hero-name{flex-direction:column;gap:42vh}
-  .hero-img{clip-path:inset(32% 22% 32% 22% round 18px)}
+  .hero-img{clip-path:inset(10% 24% 50% 24% round 18px)}
 }
 
 /* Section intros */
@@ -285,7 +285,7 @@ img{display:block}
 @media (max-width:760px){.vstage{justify-content:center}.viewer{grid-template-columns:1fr;grid-template-rows:minmax(0,62vh) auto;overflow:auto}.vstage{height:62vh}}
 
 /* Static layout for Figma import (?static) and reduced motion */
-.static .hero-img{clip-path:inset(28% 38% 22% 38% round 22px)}
+.static .hero-img{clip-path:inset(9% 38% 51% 38% round 22px)}
 .static .dcard{position:relative;top:auto!important}
 .static-mode .series{position:relative;inset:auto;overflow:visible;min-height:100vh}
 .static-mode.series-open #page{display:none}
@@ -304,7 +304,7 @@ img{display:block}
 
 <main class="static" id="page">
   <section class="hero" id="hero" aria-label="Mishel Bila">
-    <div class="hero-img" id="heroImg" aria-hidden="true"></div>
+    <div class="hero-img" id="heroImg" aria-hidden="true"><img src="photos/hero.jpg" alt=""></div>
     <h1 class="hero-name" id="heroName"><span>Mishel</span><span>Bila</span></h1>
     <div class="hero-sub" id="heroSub"><span>Photography · Art · Design</span><span>Portfolio 2026</span></div>
   </section>
@@ -841,7 +841,7 @@ img{display:block}
   const header=document.getElementById("top");
   const mobile=window.matchMedia("(max-width:640px)").matches;
   const heroTl=gsap.timeline({scrollTrigger:{trigger:"#hero",start:"top top",end:"+=130%",pin:true,scrub:.6}});
-  heroTl.fromTo("#heroImg",{clipPath:mobile?"inset(32% 22% 32% 22% round 18px)":"inset(28% 38% 22% 38% round 22px)"},{clipPath:"inset(0% 0% 0% 0% round 0px)",ease:"power2.inOut"},0)
+  heroTl.fromTo("#heroImg",{clipPath:mobile?"inset(10% 24% 50% 24% round 18px)":"inset(9% 38% 51% 38% round 22px)"},{clipPath:"inset(0% 0% 0% 0% round 0px)",ease:"power2.inOut"},0)
         .to("#heroName span:first-child",{xPercent:mobile?0:-60,yPercent:mobile?-120:0,opacity:0,ease:"power2.in"},0)
         .to("#heroName span:last-child",{xPercent:mobile?0:60,yPercent:mobile?120:0,opacity:0,ease:"power2.in"},0)
         .to("#heroSub",{opacity:0,duration:.3},0);
