@@ -76,6 +76,8 @@ img{display:block}
 .photo .intro .lede{max-width:62ch}
 .art .intro,.design .intro{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);column-gap:clamp(24px,3vw,48px)}
 .art .intro h2,.design .intro h2{font-size:clamp(44px,7vw,108px)}
+.design .intro h2{font-size:clamp(34px,5vw,92px)}
+.design .intro h2 .l1{white-space:nowrap}
 .art .intro .lede,.design .intro .lede{max-width:58ch;font-size:15px}
 .serieswrap{position:relative;padding-bottom:18vh;padding-left:var(--side-l);padding-right:var(--side-r)}
 .index{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,227,225,.2);position:relative;z-index:2}
@@ -147,7 +149,7 @@ img{display:block}
 
 /* Design: stacking cards */
 .deck{padding-bottom:20vh;padding-left:var(--side-l);padding-right:var(--side-r)}
-.dcard{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));min-height:72vh;margin-bottom:6vh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#F3EFEE;border-radius:14px;overflow:hidden;box-shadow:0 -1px 0 rgba(58,50,52,.06),0 30px 60px -40px rgba(58,50,52,.5);transform-origin:center top}
+.dcard{max-width:1180px;position:sticky;top:calc(84px + env(safe-area-inset-top,0px));min-height:72vh;margin-bottom:6vh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#F3EFEE;border-radius:14px;overflow:hidden;box-shadow:0 -1px 0 rgba(58,50,52,.06),0 30px 60px -40px rgba(58,50,52,.5);transform-origin:center top}
 .dcover{border:0;padding:0;margin:0;display:block;width:100%;min-height:42vh;cursor:pointer;background:#E1DCDA;overflow:hidden;position:relative}
 .dcover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .dcover.screens{background:#F7EDEA;display:grid;place-items:center;padding:clamp(18px,3vw,40px)}
@@ -161,7 +163,7 @@ img{display:block}
 .dcover .mock-soon{display:none}
 .dcover:hover .q .mock,.dcover:hover>img{transform:scale(1.04)}
 .dmeta h3 .dsub{display:block;margin-top:8px;font-style:italic;font-size:.5em;color:var(--rose);letter-spacing:-.01em}
-.dshort{margin:0;max-width:52ch;text-wrap:pretty}
+.dshort{margin:0;max-width:44ch;text-wrap:pretty}
 .dbtns{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px 24px}
 .dbtns .go{margin-top:0;background:none;border:0;border-bottom:1px solid var(--rose);cursor:pointer;padding:0 0 3px}
 /* Mock screen used until real screenshots arrive */
@@ -317,9 +319,8 @@ img{display:block}
 
   <section class="design" id="design" data-bg="#E1DCDA">
     <div class="intro">
-      <h2>Web &amp; graphic <em>design</em></h2>
+      <h2><span class="l1">Web &amp; graphic</span><br><em>design</em></h2>
       <div>
-        <span class="count">Web design · Graphic design</span>
         <p class="lede">Design is my primary focus. I’m still studying, but I’ve taken courses and already have various projects. Right now it is a hobby, but in the future I want to work in this field and dedicate my life to it.</p>
       </div>
     </div>
