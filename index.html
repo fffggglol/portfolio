@@ -73,10 +73,13 @@ img{display:block}
 .photo .lede,.photo .count{color:#cbbfc2}
 .photo .intro{grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .photo .intro h2{white-space:nowrap;font-size:clamp(44px,8vw,128px)}
-.photo .intro .lede{max-width:62ch}
+.photo .intro .lede{max-width:74ch;text-wrap:balance}
 .art .intro,.design .intro{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);column-gap:clamp(24px,3vw,48px)}
 .art .intro h2,.design .intro h2{font-size:clamp(44px,7vw,108px)}
-.design .intro h2{font-size:clamp(34px,5vw,92px)}
+.art .intro h2{font-size:clamp(50px,8vw,124px)}
+.design .intro{max-width:calc(1280px + var(--side-l) + var(--side-r));margin-inline:auto}
+.design .intro{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.design .intro h2{font-size:clamp(38px,6vw,118px)}
 .design .intro h2 .l1{white-space:nowrap}
 .art .intro .lede,.design .intro .lede{max-width:58ch;font-size:15px}
 .serieswrap{position:relative;padding-bottom:18vh;padding-left:var(--side-l);padding-right:var(--side-r)}
@@ -149,7 +152,7 @@ img{display:block}
 
 /* Design: stacking cards */
 .deck{padding-bottom:20vh;padding-left:var(--side-l);padding-right:var(--side-r)}
-.dcard{max-width:1180px;position:sticky;top:calc(84px + env(safe-area-inset-top,0px));min-height:72vh;margin-bottom:6vh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#F3EFEE;border-radius:14px;overflow:hidden;box-shadow:0 -1px 0 rgba(58,50,52,.06),0 30px 60px -40px rgba(58,50,52,.5);transform-origin:center top}
+.dcard{max-width:1280px;margin-inline:auto;position:sticky;top:calc(84px + env(safe-area-inset-top,0px));min-height:72vh;margin-bottom:6vh;display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);background:#F3EFEE;border-radius:14px;overflow:hidden;box-shadow:0 -1px 0 rgba(58,50,52,.06),0 30px 60px -40px rgba(58,50,52,.5);transform-origin:center top}
 .dcover{border:0;padding:0;margin:0;display:block;width:100%;min-height:42vh;cursor:pointer;background:#E1DCDA;overflow:hidden;position:relative}
 .dcover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .dcover.screens{background:#F7EDEA;display:grid;place-items:center;padding:clamp(18px,3vw,40px)}
