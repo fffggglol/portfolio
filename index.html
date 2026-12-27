@@ -71,17 +71,15 @@ img{display:block}
 /* Photography: index of series with an image trail */
 .photo{color:var(--paper)}
 .photo .lede,.photo .count{color:#cbbfc2}
-.photo .intro{grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.photo .intro{grid-template-columns:auto minmax(0,1fr);column-gap:48px;row-gap:32px}
 .photo .intro h2{white-space:nowrap;font-size:clamp(44px,8vw,128px)}
 .photo .intro .lede{max-width:74ch;text-wrap:balance}
-.art .intro,.design .intro{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);column-gap:clamp(24px,3vw,48px)}
+.art .intro,.design .intro{grid-template-columns:auto minmax(0,1fr);column-gap:48px}
 .art .intro h2,.design .intro h2{font-size:clamp(44px,7vw,108px)}
 .art .intro h2{font-size:clamp(50px,8vw,124px)}
-.design .intro{max-width:calc(1280px + var(--side-l) + var(--side-r));margin-inline:auto}
-.design .intro{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
 .design .intro h2{font-size:clamp(38px,6vw,118px)}
 .design .intro h2 .l1{white-space:nowrap}
-.art .intro .lede,.design .intro .lede{max-width:58ch;font-size:15px}
+.art .intro .lede,.design .intro .lede{max-width:58ch;font-size:17px}
 .serieswrap{position:relative;padding-bottom:18vh;padding-left:var(--side-l);padding-right:var(--side-r)}
 .index{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,227,225,.2);position:relative;z-index:2}
 .index li{border-bottom:1px solid rgba(232,227,225,.2)}
