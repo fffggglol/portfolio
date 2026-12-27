@@ -73,10 +73,10 @@ img{display:block}
 .photo .lede,.photo .count{color:#cbbfc2}
 .photo .intro{grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .photo .intro h2{white-space:nowrap;font-size:clamp(44px,8vw,128px)}
-.photo .intro .lede{max-width:72ch}
+.photo .intro .lede{max-width:62ch}
 .art .intro,.design .intro{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);column-gap:clamp(24px,3vw,48px)}
 .art .intro h2,.design .intro h2{font-size:clamp(44px,7vw,108px)}
-.art .intro .lede,.design .intro .lede{max-width:none;font-size:15px}
+.art .intro .lede,.design .intro .lede{max-width:58ch;font-size:15px}
 .serieswrap{position:relative;padding-bottom:18vh;padding-left:var(--side-l);padding-right:var(--side-r)}
 .index{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,227,225,.2);position:relative;z-index:2}
 .index li{border-bottom:1px solid rgba(232,227,225,.2)}
@@ -302,9 +302,9 @@ img{display:block}
 <header class="top" id="top">
   <a class="brand" href="#hero">Mishel Bila</a>
   <ul class="nav">
+    <li><a href="#design" data-s="design">Design</a></li>
     <li><a href="#photography" data-s="photography">Photography</a></li>
     <li><a href="#art" data-s="art">Art</a></li>
-    <li><a href="#design" data-s="design">Design</a></li>
   </ul>
 </header>
 
@@ -313,6 +313,17 @@ img{display:block}
     <div class="hero-img" id="heroImg" aria-hidden="true"></div>
     <h1 class="hero-name" id="heroName"><span>Mishel</span><span>Bila</span></h1>
     <div class="hero-sub" id="heroSub"><span>Photography · Art · Design</span><span>Portfolio 2026</span></div>
+  </section>
+
+  <section class="design" id="design" data-bg="#E1DCDA">
+    <div class="intro">
+      <h2>Web &amp; graphic <em>design</em></h2>
+      <div>
+        <span class="count">Web design · Graphic design</span>
+        <p class="lede">Design is my primary focus. I’m still studying, but I’ve taken courses and already have various projects. Right now it is a hobby, but in the future I want to work in this field and dedicate my life to it.</p>
+      </div>
+    </div>
+    <div class="deck" id="deck"></div>
   </section>
 
   <section class="photo" id="photography" data-bg="#3A3234" data-dark="1">
@@ -338,17 +349,6 @@ img{display:block}
     <div class="art-board" id="boardPencil"><div class="wall" id="wallPencil"></div></div>
     <div class="subhead"><h3>Inktober <em>2026</em></h3><span class="count">25 drawings · Days 1–25 · October 2026</span></div>
     <div class="art-board" id="boardInk"><div class="wall" id="wallInk"></div></div>
-  </section>
-
-  <section class="design" id="design" data-bg="#E1DCDA">
-    <div class="intro">
-      <h2>Web &amp; graphic <em>design</em></h2>
-      <div>
-        <span class="count">Web design · Graphic design</span>
-        <p class="lede">Design is my primary focus. I’m still studying, but I’ve taken courses and already have various projects. Right now it is a hobby, but in the future I want to work in this field and dedicate my life to it.</p>
-      </div>
-    </div>
-    <div class="deck" id="deck"></div>
   </section>
 
   <section class="about" id="about" data-bg="#E8E3E1">
