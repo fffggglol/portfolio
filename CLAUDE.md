@@ -35,9 +35,9 @@ These were tuned against Mishel's own mockups. Keep them consistent across secti
 | | value |
 |---|---|
 | Section left indent | 24 px |
-| Heading → paragraph gap | `clamp(72px, 12vw, 200px)` in Design and About; 56 px in Photography; 48 px in Art |
+| Heading → paragraph gap | `clamp(72px, 12vw, 200px)` in Design and About; `clamp(56px, 8.3vw, 160px)` in Photography; 48 px in Art |
 | Paragraph size | 17 px everywhere |
-| Design intro measure | 44ch, starts ≈48% of viewport width |
+| Design intro measure | starts ≈45% of viewport width, right edge = right edge of the project cards |
 | About text column | 560 px, lead starts ≈28% |
 
 Headings and their paragraphs align on the **first line of glyphs**, not on the box.
@@ -56,6 +56,10 @@ A project with `"layout": "split"` renders each single-image section as a `.crow
 text column beside the image, sides alternating down the page. The section label sits
 **above** its paragraph, not beside it. Sections with two or more images fall back to
 `.cblock` plus a two-column `.cshots` grid. fold uses this.
+
+`"pairNext": true` on a single-image section interlocks it with the next one (`.cpair`):
+text over image on the left, image over text on the right. fold uses it for Logo + Packaging
+and Menu + Instagram.
 
 `links` is optional; `coverFit: "screens"` fits a tall cover whole instead of cropping.
 

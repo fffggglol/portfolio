@@ -71,18 +71,20 @@ img{display:block}
 /* Photography: index of series with an image trail */
 .photo{color:var(--paper)}
 .photo .lede,.photo .count{color:#cbbfc2}
-.photo .intro{grid-template-columns:auto minmax(0,1fr);column-gap:56px;row-gap:32px;align-items:start}
+.photo .intro{grid-template-columns:auto minmax(0,1fr);column-gap:clamp(56px,8.3vw,160px);row-gap:32px;align-items:start}
 .photo .intro h2{white-space:nowrap;font-size:clamp(44px,8vw,128px)}
 .photo .intro .lede{max-width:74ch;text-wrap:balance}
 .art .intro,.design .intro{grid-template-columns:auto minmax(0,1fr);column-gap:48px}
-.design .intro{column-gap:clamp(72px,12vw,200px);align-items:start}
+/* right edge follows the project cards (max 1280px, centred) */
+.design .intro{column-gap:clamp(72px,12vw,200px);align-items:start;padding-right:max(var(--side-r),calc((100% - 1280px)/2))}
 .design .intro>div{margin-top:-12px}
 .art .intro h2,.design .intro h2{font-size:clamp(44px,7vw,108px)}
 .art .intro h2{font-size:clamp(50px,8vw,124px)}
 .design .intro h2{font-size:clamp(38px,6vw,118px)}
 .design .intro h2 .l1{white-space:nowrap}
 .art .intro .lede,.design .intro .lede{max-width:58ch;font-size:17px}
-.design .intro .lede{max-width:44ch}
+.design .intro .lede{max-width:none;text-wrap:wrap}
+.lede .keep{display:inline-block}
 .serieswrap{position:relative;padding-bottom:18vh;padding-left:var(--side-l);padding-right:var(--side-r)}
 .index{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,227,225,.2);position:relative;z-index:2}
 .index li{border-bottom:1px solid rgba(232,227,225,.2)}
@@ -358,7 +360,7 @@ img{display:block}
     <div class="intro">
       <h2><span class="l1">Web &amp; graphic</span><br><em>design</em></h2>
       <div>
-        <p class="lede">Design is my primary focus. I’m still studying, but I’ve taken courses and already have various projects. Right now it is a hobby, but in the future I want to work in this field and dedicate my life to it.</p>
+        <p class="lede">Design is my primary focus. I’m still studying, but I’ve taken courses and already have various projects. Right now it is a hobby, but in the future I want to work in this field and dedicate <span class="keep">my life to it.</span></p>
       </div>
     </div>
     <div class="deck" id="deck"></div>
@@ -380,7 +382,7 @@ img{display:block}
       <h2>Drawing &amp; <em>painting</em></h2>
       <div>
         <span class="count">2 series</span>
-        <p class="lede">I have been drawing for most of my life; it is a hobby that has been with me since childhood. Currently, I am exploring different textures and drawing techniques. I especially love drawing portraits and flowers.</p>
+        <p class="lede">I have been drawing for most of my life; it is a hobby that has been with me since childhood. Currently, I am exploring different textures and drawing techniques. <span class="keep">I especially love drawing portraits and flowers.</span></p>
       </div>
     </div>
     <div class="subhead"><h3>Pencil</h3><span class="count">15 drawings · Sketchbook · 2026</span></div>
