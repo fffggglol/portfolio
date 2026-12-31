@@ -196,6 +196,8 @@ img{display:block}
 .chero h2 .w{display:inline-block}
 .csub{margin:0;font-family:var(--display);font-style:italic;font-weight:340;font-size:clamp(24px,3vw,40px);color:var(--rose);font-variation-settings:"SOFT" 100,"opsz" 72}
 .clede{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);margin-top:4vh}
+.cintro{margin-top:22px}
+.cintro p{margin:0 0 14px;font-size:17px;line-height:1.6;text-wrap:pretty}
 .clede p{margin:0;font-size:17px;line-height:1.6;text-wrap:pretty}
 .clede .facts{align-content:start;gap:12px 22px}
 .clede .big{font-family:var(--display);font-size:clamp(20px,1.9vw,26px);line-height:1.35;font-variation-settings:"SOFT" 100,"opsz" 36}
@@ -251,7 +253,8 @@ img{display:block}
 
 .cshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:62px;margin-bottom:6vh;align-items:start}
 .crow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,5vw,88px);padding-block:6vh;border-top:1px solid var(--stone);align-items:start}
-.crow .ctxt{display:grid;grid-template-columns:minmax(110px,.45fr) minmax(0,1fr);gap:20px}
+.crow .ctxt{display:block}
+.crow .ctxt>.ceyebrow{margin-bottom:18px}
 .crow .cshots{display:block;margin:0}
 .crow.flip .cshots{order:-1}
 @media (max-width:860px){.crow{grid-template-columns:1fr}.crow.flip .cshots{order:0}}
@@ -768,7 +771,7 @@ img{display:block}
         <span class="ceyebrow">${p.no} — ${esc(p.type)} · ${p.year}</span>
         <h2><span class="w">${esc(p.title)}</span></h2>
         <p class="csub">${esc(p.sub)}</p>
-        <div class="clede"><div><p class="big">${esc(p.short)}</p>${p.intro?`<div style="margin-top:18px">${ps(p.intro)}</div>`:""}</div><dl class="facts"><dt>Year</dt><dd>${p.year}</dd><dt>For</dt><dd>${esc(p.for)}</dd><dt>Tools</dt><dd>${esc(p.tools)}</dd></dl></div>
+        <div class="clede"><div><p class="big">${esc(p.short)}</p></div><dl class="facts"><dt>Year</dt><dd>${p.year}</dd><dt>For</dt><dd>${esc(p.for)}</dd><dt>Tools</dt><dd>${esc(p.tools)}</dd></dl></div>${p.intro?`<div class="cintro">${ps(p.intro)}</div>`:""}
       </header>
       ${p.heroShot?shot(p.heroShot,true):""}
       ${(()=>{let solo=-1;return p.sections.map(sec=>{const body=`<span class="ceyebrow">${esc(sec.h)}</span><div>${ps(sec.ps||[])}${sec.table?table(sec.table):""}${sec.list?blist(sec.list):""}${ps(sec.after||[])}</div>`;if(p.layout==="split"&&sec.shots&&sec.shots.length===1){solo++;return `<section class="crow${solo%2?" flip":""}"><div class="ctxt">${body}</div><div class="cshots">${shot(sec.shots[0])}</div></section>`;}return `<section class="cblock">${body}</section>${sec.shots?`<div class="cshots">${sec.shots.map(g=>shot(g)).join("")}</div>`:""}${sec.screens?`<div class="cscreens">${sec.screens.map(g=>`<figure><img src="${g.src}" alt="${esc(p.title)}: ${esc(g.cap)}" loading="lazy"><figcaption>${esc(g.cap)}</figcaption></figure>`).join("")}</div>`:""}`;}).join("");})()}${""}
